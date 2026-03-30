@@ -1,33 +1,28 @@
-# Environnements virtuels
-venv/
-env/
-ENV/
+# Secrets
 .env
+.env.local
+.env.production
+.env.*.local
+credentials.json
+service_account.json
 
-# Fichiers Python compilés
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
-
-# Fichiers Streamlit
-.streamlit/secrets.toml
-
-# Fichiers système
-.DS_Store
-.idea/
-.vscode/
-
-# Fichiers de clés API et secrets
+# GCP / Firebase
 *.pem
 *.key
-api_key.txt
-secrets.json
+*-adminsdk-*.json
 
-# Base de données locale
-*.db
-*.sqlite 
+# Streamlit
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Audio temp
+temp_audio_*.mp3
+
+# OS
+.DS_Store
+Thumbs.db
